@@ -94,7 +94,7 @@ CREATE TABLE weather_stations (
     station_name VARCHAR(100) NOT NULL
 ) ENGINE = INNODB;
 
--- Таблиця-журнал для тригера логування видалень
+
 CREATE TABLE alerts_delete_log (
     log_id           BIGINT AUTO_INCREMENT PRIMARY KEY,
     deleted_alert_id BIGINT       NOT NULL,
