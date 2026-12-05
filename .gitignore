@@ -1,0 +1,9 @@
+app/config/app.yml
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+app/config/app.yml
+__pycache__/
+*.egg-info/
+.venv/
